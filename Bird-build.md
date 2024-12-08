@@ -1,17 +1,14 @@
 # Как сбилдить bird
 ## Зависимости
-`sudo apt update`
-`sudo apt install build-essential bison m4 flex`
-`sudo apt install libncurses5-dev libncursesw5-dev libreadline-dev libssh-dev` 
-для документации - `sudo apt install linuxdoc-tools texlive`
-
+`sudo apt update`  
+`sudo apt install build-essential bison m4 flex`  
+`sudo apt install libncurses5-dev libncursesw5-dev libreadline-dev libssh-dev`  
+для документации - `sudo apt install linuxdoc-tools texlive`  
 ##
-клонируем репу - `git clone https://gitlab.nic.cz/labs/bird.git`
-переходим в папку bird'a - `cd bird`
-переключаемся на стабильную версию - `git checkout v2.15.1`
-`sudo apt install autoconf automake` -
-`autoreconf`
-`./configure`
+клонируем репу - `git clone https://gitlab.nic.cz/labs/bird.git`  
+переходим в папку bird'a - `cd bird`  
+переключаемся на стабильную версию - `git checkout v2.15.1`  
+`sudo apt install autoconf automake` -> `autoreconf` -> `./configure`  
 должен быть какой-то такой вывод: 
 ```     
     BIRD was configured with the following options:
