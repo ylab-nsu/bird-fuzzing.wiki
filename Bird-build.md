@@ -6,6 +6,7 @@
 для документации - `sudo apt install linuxdoc-tools texlive`  
 ##
 клонируем репу - `git clone https://gitlab.nic.cz/labs/bird.git`  
+github зеркало - `git clone https://github.com/CZ-NIC/bird.git`  
 переходим в папку bird'a - `cd bird`  
 переключаемся на стабильную версию - `git checkout v2.15.1`  
 `sudo apt install autoconf automake` -> `autoreconf` -> `./configure`  
