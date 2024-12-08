@@ -24,14 +24,13 @@
         Kernel MPLS support:	yes
         Client:			yes
 ```
-`make`
-`sudo make install`
-
-`sudo bird`
-`sudo apt install btop`
-`btop`
-в строке filter воодим bird, если есть значит всё файн
-ну или `ps aux | grep bird`
-доп проверка 
-`sudo birdc` -> `show status`
+`make`  
+`sudo make install`  
+`sudo bird`  
+`sudo apt install btop`  
+`btop`  
+в строке filter воодим bird, если есть значит всё в рабочем состоянии
+ну или `ps aux | grep bird`  
+доп проверка:  
+`sudo birdc` -> `show status`  
 
