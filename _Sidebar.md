@@ -11,3 +11,4 @@
 * [FIB](https://github.com/ylab-nsu/bird-fuzzing/wiki/FIB)
 * [network_topology_guide](https://github.com/ylab-nsu/bird-fuzzing/wiki/network_topology_guide)
 * [RIP](https://github.com/ylab-nsu/bird-fuzzing/wiki/RIP)
+* [Compose guide](https://github.com/ylab-nsu/bird-fuzzing/wiki/docker‐compose-guide)
