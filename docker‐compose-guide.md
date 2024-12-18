@@ -12,6 +12,8 @@
 
 ```docker-compose up -d```
 
+также можно одной командой ```docker-compose up --build -d```
+
 Здесь мы делаем следующие:
 
 * Создаем сеть **fuzz_bird_network**.
