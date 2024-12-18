@@ -25,3 +25,5 @@
 ```docker exec -it bird-container-test /bin/bash```
 * Вход в fuzzer-container:
 ```docker exec -it fuzzer-container /bin/bash```
+
+также для настройки ssh надо зайти в контейнер берда и прописать ```/usr/sbin/sshd -D &```
