@@ -13,3 +13,4 @@
 * [RIP](https://github.com/ylab-nsu/bird-fuzzing/wiki/RIP)
 * [Compose guide](https://github.com/ylab-nsu/bird-fuzzing/wiki/docker‐compose-guide)
 * [Report(Binary based)](https://github.com/ylab-nsu/bird-fuzzing/wiki/Report(Binary‐based))
+* [Report Big tests](https://github.com/ylab-nsu/bird-fuzzing/wiki/Report-Big-Tests)
