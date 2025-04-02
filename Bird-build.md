@@ -40,4 +40,5 @@ github зеркало - `git clone https://github.com/CZ-NIC/bird.git`
 `sudo apt install clang -y`
 После можно воспользоваться скриптом
 `./nest/fuzz/build.sh` - из корневой папки проекта
+`./obj/nest/fuzz/{TEST_FILE}` - запуск тестов
 
